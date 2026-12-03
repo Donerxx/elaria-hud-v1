@@ -1,7 +1,6 @@
 # elaria-hud-v1
 Original ELARIA HUD (2025) – a free-to-use and fully editable FiveM HUD. Includes source files, customizable HUD positioning via /hudedit, and additional Lua exports for icon color and blinking control. Free to use, modify and integrate into your own projects.
 
-
 ## 🇱🇹 LIETUVIŠKAI
 
 Sveiki,
@@ -16,14 +15,13 @@ Galite naudoti savo projektuose, redaguoti, pritaikyti pagal savo poreikius ar k
 
 Turėkite omenyje, kad HTML ir CSS kodas nėra pats tvarkingiausias, kadangi tai buvo nemokama versija, kurios nebeturiu tikslo papildomai tobulinti. Dalinuosi būtent originalia 2025 metų versija.
 
-**HUD pozicijų redagavimas:**
-Norėdami pakeisti HUD elementų pozicijas, žaidime naudokite komandą `/hudedit`.
+**Suderinamumas:**
+- Pritaikyta naujausiai ESX Extended versijai.
+- HUD pozicijų redagavimas naudojant `/hudedit`.
 
 ### Papildomi exportai
 
 **elaria_others4 – SetBank**
-
-Pridedamos HUD ikonų valdymo funkcijos:
 
 - `SetVectorIconColor` – ikonos spalvos keitimas.
 - `SetVectorIconBlink` – ikonos mirksėjimo įjungimas arba išjungimas.
@@ -57,14 +55,13 @@ You are free to use this HUD in your own projects, modify it, customize it, or d
 
 Please keep in mind that the HTML and CSS code isn't the cleanest or most optimized. This was originally a free version, and I don't plan on spending any more time updating or polishing it. What I'm sharing is the original 2025 version.
 
-**HUD positioning:**
-To customize and reposition HUD elements, use the `/hudedit` command in-game.
+**Compatibility:**
+- Adapted for the latest ESX Extended version.
+- HUD positioning and customization via `/hudedit`.
 
 ### Additional exports
 
 **elaria_others4 – SetBank**
-
-Included HUD icon control functions:
 
 - `SetVectorIconColor` – changes an icon's color.
 - `SetVectorIconBlink` – enables or disables an icon's blinking animation.
